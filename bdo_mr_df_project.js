@@ -56,7 +56,7 @@ define(['N/file', 'N/record', 'N/sftp', 'N/search'],
                     let objFile = file.load({id: 6059}); //this is a test file for project-task sync
                     objConnection.upload({
                         file: objFile,
-                        filename: 'testprojectupload.xml',
+                        filename: 'testprojectupload1.xml',
                         directory: 'Import/ProjectImport'
                     });
                 } catch (err){
